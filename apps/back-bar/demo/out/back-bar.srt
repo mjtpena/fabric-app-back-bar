@@ -1,0 +1,71 @@
+1
+00:00:03,202 --> 00:00:07,577
+Every holiday party bar order starts as a guess—until wine runs
+
+2
+00:00:07,577 --> 00:00:11,952
+dry at nine-forty and forty cartons of ginger beer stay sealed.
+
+3
+00:00:12,402 --> 00:00:14,962
+Back Bar models the entire evening on three
+
+4
+00:00:14,962 --> 00:00:17,462
+lit glass shelves, one bottle per product.
+
+5
+00:00:17,912 --> 00:00:22,710
+Each bottle shows its projected liquid level at the scrubbed hour, a
+
+6
+00:00:22,710 --> 00:00:26,732
+brass par tick, and a dashed ghost line for actual pours.
+
+7
+00:00:27,802 --> 00:00:32,822
+Scrubbing the mirror timeline forward drains each bottle along the first-hour rush curve.
+
+8
+00:00:33,272 --> 00:00:35,886
+Switching to the Burn risk lens highlights
+
+9
+00:00:35,886 --> 00:00:39,372
+Marlborough Sauvignon—projected to run dry before close.
+
+10
+00:00:40,176 --> 00:00:46,096
+Clicking the dry-before-close alert in Today focuses the exact bottle on the shelf.
+
+11
+00:00:46,546 --> 00:00:50,846
+Switching View As to Bartender narrows the shelf to the speed rail.
+
+12
+00:00:51,648 --> 00:00:55,904
+On the Par Sheet, serves convert to bottles, add the safety buffer,
+
+13
+00:00:55,904 --> 00:00:59,778
+subtract stock on hand, and round up to whole supplier cases.
+
+14
+00:01:00,228 --> 00:01:03,598
+Every number matches the accessible List view on the shelf.
+
+15
+00:01:04,407 --> 00:01:09,597
+During service, bartenders tap big Speed Rail buttons to log pours.
+
+16
+00:01:10,047 --> 00:01:15,287
+Each pour updates the 30-minute rolling burn rate and stock-out forecast automatically.
+
+17
+00:01:15,737 --> 00:01:18,644
+That is Back Bar: right cases ordered, right
+
+18
+00:01:18,644 --> 00:01:21,947
+bartenders staffed, and zero surprise dry bottles.
